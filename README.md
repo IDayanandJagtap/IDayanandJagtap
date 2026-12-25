@@ -1,6 +1,6 @@
 ## Dayanand Jagtap
 
-Backend engineer at **Viridium** (Pune, India). I design and build the systems behind a multi-tenant AI platform: LLM pipelines, evaluation engines over large hierarchies, auth and tenant routing, and the async Python services that carry them.
+Backend engineer at **Viridium** (Pune, India). I design and build the systems behind an AI platform: LLM pipelines, evaluation engines over large hierarchies, auth and tenant routing, and the async services that carry them.
 
 **A few numbers from that work**
 
@@ -12,7 +12,7 @@ Backend engineer at **Viridium** (Pune, India). I design and build the systems b
 
 - [An idempotent, cost-aware AI batch pipeline](https://dayanandjagtap.vercel.app/case-studies/idempotent-ai-batch-pipeline)
 - [A workflow that only re-does what actually changed](https://dayanandjagtap.vercel.app/case-studies/incremental-workflow-orchestration)
-- [A multi-tenant authentication & authorization spine](https://dayanandjagtap.vercel.app/case-studies/multi-tenant-auth-spine)
+- [One authentication & authorization path for every customer](https://dayanandjagtap.vercel.app/case-studies/multi-tenant-auth-spine)
 - [Moving a live service from sync to async, one layer at a time](https://dayanandjagtap.vercel.app/case-studies/sync-to-async-migration)
 - [All case studies →](https://dayanandjagtap.vercel.app/#case-studies)
 
