@@ -1,41 +1,23 @@
-<div align="center">
-  <h1>Hi there, I'm Dayanand👋 </h1>
-</div>
+## Dayanand Jagtap
 
-I'm a passionate developer focused on building web applications and improving my skills in various programming domains.<br>
-Based in Pune, India, I enjoy solving all sorts of problems.<br><br>
-![Profile Views](https://komarev.com/ghpvc/?username=IDayanandJagtap&color=blue)
-<br>
-## Skills
+Backend engineer at **Viridium** (Pune, India). I design and build the systems behind a multi-tenant AI platform: LLM pipelines, evaluation engines over large hierarchies, auth and tenant routing, and the async Python services that carry them.
 
-- **Languages**: JavaScript, Typescript, Python
-- **Frameworks**: React, Next.js, Node.js, Express.js, Flask
-- **Cloud**: Azure
-- **Ops**: GitHub Actions
-- **Tools**: Git, Docker, VSCode
+**A few numbers from that work**
 
+- **p95 latency −92%** (1 min 45 s → 8 s) after leading a live Flask → async FastAPI migration
+- **2 min → under 6 s** for the largest hierarchy load, by changing the data shape instead of tuning recursion
+- **One LLM call per item, ever**: results cached by content hash, so re-runs skip unchanged data
 
-## Projects
+**Case studies** (problem → decisions → tradeoffs → outcome)
 
-Here are some of my notable projects:
+- [An idempotent, cost-aware AI batch pipeline](https://dayanandjagtap.vercel.app/case-studies/idempotent-ai-batch-pipeline)
+- [A workflow that only re-does what actually changed](https://dayanandjagtap.vercel.app/case-studies/incremental-workflow-orchestration)
+- [A multi-tenant authentication & authorization spine](https://dayanandjagtap.vercel.app/case-studies/multi-tenant-auth-spine)
+- [Moving a live service from sync to async, one layer at a time](https://dayanandjagtap.vercel.app/case-studies/sync-to-async-migration)
+- [All case studies →](https://dayanandjagtap.vercel.app/#case-studies)
 
-- [Blogin Frontend](https://github.com/IDayanandJagtap/blogin-frontend): A frontend for a blogging platform.
-- [Blogin Backend](https://github.com/IDayanandJagtap/blogin-backend): The backend service for the blogging platform.
-- [Placement Portal](https://github.com/IDayanandJagtap/placement-portal): A platform to manage placement activities.
-- [Portfolio](https://github.com/IDayanandJagtap/dayanandjagtap): My personal portfolio website.
+**Stack:** Python · async FastAPI · PostgreSQL · Azure (AKS, Service Bus) · Redis · LangGraph
 
+**Building in public:** [xcalator](https://github.com/IDayanandJagtap/xcalator), which turns what I learn into what I share. Next up: a job queue on plain Postgres (`SKIP LOCKED`, idempotency keys, retries, load-tested).
 
-## Contact
-
-- 📧 Email: <a href="mailto:idayanandjagtap@gmail.com" target="_blank">📧 Mail me here</a>
-- 🌐 Website: [Visit my portfolio](https://dayanandjagtap.vercel.app)
-- 💼 LinkedIn: [Dayanand's LinkedIn](https://www.linkedin.com/in/dayanand-jagtap-485502281)
-- 🐦 Twitter: [Dayanand's Twitter](https://x.com/IDayanandJagtap?t=9whRp6I0Wb169Kqp-OMA7Q&s=09)
-
-
-## Stats
-
-![Stats](https://github-readme-stats.vercel.app/api/top-langs?username=idayanandjagtap&show_icons=true&locale=en&layout=compact)
-
-
-
+[Portfolio](https://dayanandjagtap.vercel.app) · [LinkedIn](https://www.linkedin.com/in/idayanandjagtap) · [X](https://x.com/IDayanandJagtap) · [Email](mailto:idayanandjagtap@gmail.com)
