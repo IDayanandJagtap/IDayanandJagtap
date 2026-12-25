@@ -20,4 +20,4 @@ Backend engineer at **Viridium** (Pune, India). I design and build the systems b
 
 **Building in public:** [xcalator](https://github.com/IDayanandJagtap/xcalator), which turns what I learn into what I share. Next up: a job queue on plain Postgres (`SKIP LOCKED`, idempotency keys, retries, load-tested).
 
-[Portfolio](https://dayanandjagtap.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dayanand-jagtap-485502281) · [X](https://x.com/IDayanandJagtap) · [Email](mailto:idayanandjagtap@gmail.com)
+[Portfolio](https://dayanandjagtap.vercel.app) · [LinkedIn](https://www.linkedin.com/in/idayanandjagtap) · [X](https://x.com/IDayanandJagtap) · [Email](mailto:idayanandjagtap@gmail.com)
