@@ -1,6 +1,6 @@
 ## Dayanand Jagtap
 
-Platform engineer at **Viridium** (Pune, India). I design and build the systems behind an AI product: LLM pipelines, evaluation engines over large hierarchies, auth and tenant routing, the async services that carry them, and the Azure infrastructure they run on.
+Software engineer at **Viridium** (Pune, India). I design and build the systems behind an AI product: LLM pipelines, evaluation engines over large hierarchies, auth and tenant routing, the async services that carry them, and the Azure infrastructure they run on.
 
 **A few numbers from that work**
 
